@@ -1,0 +1,244 @@
+city,bezirk
+Berlin,"Mitte
+Friedrichshain-Kreuzberg
+Pankow
+Charlottenburg-Wilmersdorf
+Spandau
+Steglitz-Zehlendorf
+Tempelhof-Schöneberg
+Neukölln
+Treptow-Köpenick
+Marzahn-Hellersdorf
+Lichtenberg
+Reinickendorf"
+Bielefeld,"Brackwede
+Dornberg
+Gadderbaum
+Heepen
+Jöllenbeck
+Mitte
+Schildesche
+Senne
+Sennestadt
+Stieghorst"
+Bochum,"Bochum Mitte (I)
+Bochum Wattenscheid (II)
+Bochum Nord (III)
+Bochum Ost (IV)
+Bochum Süd (V)
+Bochum Südwest (VI)"
+Bonn,"Bad Godesberg
+Beuel
+Bonn
+Hardtberg"
+Bremen,"Mitte 1 
+Süd 2 
+Ost 3
+West 4
+Nord 5"
+Dortmund,"West
+Nord
+Ost
+Eving
+Scharnhorst
+Brackel
+Aplerbeck
+Hörde
+Hombruch
+Lütgendortmund
+Huckarde
+Mengede"
+Dresden,"Altstadt
+Neustadt
+Pieschen
+Klotzsche
+Loschwitz
+Blasewitz
+Leuben
+Prohlis
+Plauen
+Cotta
+Altfranken
+Cossebaude
+Gompitz
+Langebrück
+Mobschatz
+Oberwartha
+Schönborn
+Schönfeld-Weißig"
+Duisburg,"Walsum
+Hamborn
+Meiderich/Beeck
+Homberg/Ruhrort/Baerl
+Duisburg-Mitte
+Rheinhausen
+Duisburg-Süd"
+Düsseldorf,"Stadtbezirk 1
+Stadtbezirk 2
+Stadtbezirk 3
+Stadtbezirk 4
+Stadtbezirk 5
+Stadtbezirk 6
+Stadtbezirk 7
+Stadtbezirk 8
+Stadtbezirk 9
+Stadtbezirk 10"
+Essen,"Bezirk I Stadtmitte / Frillendorf
+Bezirk II Rüttenscheid / Bergerhausen
+Bezirk III Essen-West
+Bezirk IV Borbeck
+Bezirk V Altenessen / Karnap / Vogelheim
+Bezirk VI Zollverein
+Bezirk VII Steele / Kray
+Bezirk VIII Ruhrhalbinsel
+Bezirk IX Werden / Kettwig / Bredeney"
+Frankfurt am Main,"Innenstadt I
+Innenstadt II
+Innenstadt III
+Bornheim/Ostend
+Süd
+West 
+Mitte-West 
+Nord-West 
+Mitte-Nord 
+Nord-Ost 
+Ost
+Kalbach/Riedberg 
+Nieder-Erlenbach 
+Harheim
+Nieder-Eschbach 
+Bergen-Enkheim"
+Hamburg,"Hamburg-Mitte
+Altona
+Eimsbüttel
+Hamburg-Nord
+Wandsbek
+Bergedorf
+Harburg"
+Hannover,"Mitte 
+Vahrenwald-List 
+Bothfeld-Vahrenheide
+Buchholz-Kleefeld
+Misburg-Anderten
+Kirchrode-Bemerode-Wülferode
+Südstadt-Bult
+Döhren-Wülfel
+Ricklingen
+Linden-Limmer
+Ahlem-Badenstedt-Davenstedt
+Herrenhausen-Stöcken
+Nord"
+Karlsruhe,"Innenstadt-Ost
+Innenstadt-West
+Südstadt
+Südweststadt
+Weststadt
+Nordweststadt
+Oststadt
+Mühlburg
+Daxlanden
+Knielingen
+Grünwinkel
+Oberreut
+Beiertheim-Bulach
+Weiherfeld-Dammerstock
+Rüppurr
+Waldstadt
+Rintheim
+Hagsfeld
+Durlach
+Grötzingen
+Stupferich
+Hohenwettersbach
+Wolfartsweier
+Grünwettersbach
+Palmbach
+Neureut
+Nordstadt"
+Köln,"Innenstadt
+Rodenkirchen
+Lindenthal
+Ehrenfeld
+Nippes
+Chorweiler
+Porz
+Kalk
+Mülheim"
+Leipzig,"Mitte
+Nordost
+Ost
+Südost
+Süd
+Südwest
+West
+Alt-West
+Nordwest
+Nord"
+München,"Altstadt-Lehel
+Ludwigsvorstadt-Isarvorstadt
+Maxvorstadt
+Schwabing-West
+Au-Haidhausen
+Sendling
+Sendling-Westpark
+Schwanthalerhöhe
+Neuhausen-Nymphenburg
+Moosach
+Milbertshofen-Am Hart
+Schwabing-Freimann
+Bogenhausen
+Berg am Laim
+Trudering-Riem
+Ramersdorf-Perlach
+Obergiesing-Fasangarten
+Untergiesing-Harlaching
+Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln
+Hadern
+Pasing-Obermenzing
+Aubing-Lochhausen-Langwied
+Allach-Untermenzing
+Feldmoching-Hasenbergl
+Laim"
+Nürnberg,"Altstadt und engere Innenstadt
+Weiterer Innenstadtgürtel Süd
+Weiterer Innenstadtgürtel West/Nord/Ost
+Südöstliche Außenstadt
+Südliche Außenstadt
+Südwestliche Außenstadt 
+Westliche Außenstadt
+Nordwestliche Außenstadt
+Nordöstliche Außenstadt
+Östliche Außenstadt"
+Stuttgart,"Stuttgart-Mitte
+Stuttgart-Nord
+Stuttgart-Ost
+Stuttgart-Süd
+Stuttgart-West
+Bad Cannstatt
+Birkach
+Botnang
+Degerloch
+Feuerbach
+Hedelfingen
+Möhringen
+Mühlhausen
+Münster
+Obertürkheim
+Plieningen
+Sillenbuch
+Stammheim
+Untertürkheim
+Vaihingen
+Wangen
+Weilimdorf
+Zuffenhausen"
+Wuppertal,"Elberfeld
+Elberfeld-West
+Uellendahl-Katernberg
+Vohwinkel
+Cronenberg
+Barmen
+Oberbarmen
+Heckinghausen
+Langerfeld-Beyenburg
+Ronsdorf"

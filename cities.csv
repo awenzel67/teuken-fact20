@@ -1,0 +1,236 @@
+Nr,bezirk,city
+1,Mitte,Berlin
+2,Friedrichshain-Kreuzberg,Berlin
+3,Pankow,Berlin
+4,Charlottenburg-Wilmersdorf,Berlin
+5,Spandau,Berlin
+6,Steglitz-Zehlendorf,Berlin
+7,Tempelhof-Schöneberg,Berlin
+8,Neukölln,Berlin
+9,Treptow-Köpenick,Berlin
+10,Marzahn-Hellersdorf,Berlin
+11,Lichtenberg,Berlin
+12,Reinickendorf,Berlin
+1,Brackwede,Bielefeld
+2,Dornberg,Bielefeld
+3,Gadderbaum,Bielefeld
+4,Heepen,Bielefeld
+5,Jöllenbeck,Bielefeld
+6,Mitte,Bielefeld
+7,Schildesche,Bielefeld
+8,Senne,Bielefeld
+9,Sennestadt,Bielefeld
+10,Stieghorst,Bielefeld
+1,Bochum Mitte (I),Bochum
+2,Bochum Wattenscheid (II),Bochum
+3,Bochum Nord (III),Bochum
+4,Bochum Ost (IV),Bochum
+5,Bochum Süd (V),Bochum
+6,Bochum Südwest (VI),Bochum
+1,Bad Godesberg,Bonn
+2,Beuel,Bonn
+3,Bonn,Bonn
+4,Hardtberg,Bonn
+1,Mitte 1 ,Bremen
+2,Süd 2 ,Bremen
+3,Ost 3,Bremen
+4,West 4,Bremen
+5,Nord 5,Bremen
+1,West,Dortmund
+2,Nord,Dortmund
+3,Ost,Dortmund
+4,Eving,Dortmund
+5,Scharnhorst,Dortmund
+6,Brackel,Dortmund
+7,Aplerbeck,Dortmund
+8,Hörde,Dortmund
+9,Hombruch,Dortmund
+10,Lütgendortmund,Dortmund
+11,Huckarde,Dortmund
+12,Mengede,Dortmund
+1,Altstadt,Dresden
+2,Neustadt,Dresden
+3,Pieschen,Dresden
+4,Klotzsche,Dresden
+5,Loschwitz,Dresden
+6,Blasewitz,Dresden
+7,Leuben,Dresden
+8,Prohlis,Dresden
+9,Plauen,Dresden
+10,Cotta,Dresden
+1,Walsum,Duisburg
+2,Hamborn,Duisburg
+3,Meiderich/Beeck,Duisburg
+4,Homberg/Ruhrort/Baerl,Duisburg
+5,Duisburg-Mitte,Duisburg
+6,Rheinhausen,Duisburg
+7,Duisburg-Süd,Duisburg
+1,Stadtbezirk 1,Düsseldorf
+2,Stadtbezirk 2,Düsseldorf
+3,Stadtbezirk 3,Düsseldorf
+4,Stadtbezirk 4,Düsseldorf
+5,Stadtbezirk 5,Düsseldorf
+6,Stadtbezirk 6,Düsseldorf
+7,Stadtbezirk 7,Düsseldorf
+8,Stadtbezirk 8,Düsseldorf
+9,Stadtbezirk 9,Düsseldorf
+10,Stadtbezirk 10,Düsseldorf
+1,Bezirk I Stadtmitte / Frillendorf,Essen
+2,Bezirk II Rüttenscheid / Bergerhausen,Essen
+3,Bezirk III Essen-West,Essen
+4,Bezirk IV Borbeck,Essen
+5,Bezirk V Altenessen / Karnap / Vogelheim,Essen
+6,Bezirk VI Zollverein,Essen
+7,Bezirk VII Steele / Kray,Essen
+8,Bezirk VIII Ruhrhalbinsel,Essen
+9,Bezirk IX Werden / Kettwig / Bredeney,Essen
+1,Innenstadt I,Frankfurt am Main
+2,Innenstadt II,Frankfurt am Main
+3,Innenstadt III,Frankfurt am Main
+4,Bornheim/Ostend,Frankfurt am Main
+5,Süd,Frankfurt am Main
+6,West ,Frankfurt am Main
+7,Mitte-West ,Frankfurt am Main
+8,Nord-West ,Frankfurt am Main
+9,Mitte-Nord ,Frankfurt am Main
+10,Nord-Ost ,Frankfurt am Main
+11,Ost,Frankfurt am Main
+12,Kalbach/Riedberg ,Frankfurt am Main
+13,Nieder-Erlenbach ,Frankfurt am Main
+14,Harheim,Frankfurt am Main
+15,Nieder-Eschbach ,Frankfurt am Main
+16,Bergen-Enkheim,Frankfurt am Main
+1,Hamburg-Mitte,Hamburg
+2,Altona,Hamburg
+3,Eimsbüttel,Hamburg
+4,Hamburg-Nord,Hamburg
+5,Wandsbek,Hamburg
+6,Bergedorf,Hamburg
+7,Harburg,Hamburg
+1,Mitte ,Hannover
+2,Vahrenwald-List ,Hannover
+3,Bothfeld-Vahrenheide,Hannover
+4,Buchholz-Kleefeld,Hannover
+5,Misburg-Anderten,Hannover
+6,Kirchrode-Bemerode-Wülferode,Hannover
+7,Südstadt-Bult,Hannover
+8,Döhren-Wülfel,Hannover
+9,Ricklingen,Hannover
+10,Linden-Limmer,Hannover
+11,Ahlem-Badenstedt-Davenstedt,Hannover
+12,Herrenhausen-Stöcken,Hannover
+13,Nord,Hannover
+1,Innenstadt-Ost,Karlsruhe
+2,Innenstadt-West,Karlsruhe
+3,Südstadt,Karlsruhe
+4,Südweststadt,Karlsruhe
+5,Weststadt,Karlsruhe
+6,Nordweststadt,Karlsruhe
+7,Oststadt,Karlsruhe
+8,Mühlburg,Karlsruhe
+9,Daxlanden,Karlsruhe
+10,Knielingen,Karlsruhe
+11,Grünwinkel,Karlsruhe
+12,Oberreut,Karlsruhe
+13,Beiertheim-Bulach,Karlsruhe
+14,Weiherfeld-Dammerstock,Karlsruhe
+15,Rüppurr,Karlsruhe
+16,Waldstadt,Karlsruhe
+17,Rintheim,Karlsruhe
+18,Hagsfeld,Karlsruhe
+19,Durlach,Karlsruhe
+20,Grötzingen,Karlsruhe
+21,Stupferich,Karlsruhe
+22,Hohenwettersbach,Karlsruhe
+23,Wolfartsweier,Karlsruhe
+24,Grünwettersbach,Karlsruhe
+25,Palmbach,Karlsruhe
+26,Neureut,Karlsruhe
+27,Nordstadt,Karlsruhe
+1,Innenstadt,Köln
+2,Rodenkirchen,Köln
+3,Lindenthal,Köln
+4,Ehrenfeld,Köln
+5,Nippes,Köln
+6,Chorweiler,Köln
+7,Porz,Köln
+8,Kalk,Köln
+9,Mülheim,Köln
+1,Mitte,Leipzig
+2,Nordost,Leipzig
+3,Ost,Leipzig
+4,Südost,Leipzig
+5,Süd,Leipzig
+6,Südwest,Leipzig
+7,West,Leipzig
+8,Alt-West,Leipzig
+9,Nordwest,Leipzig
+10,Nord,Leipzig
+1,Altstadt-Lehel,München
+2,Ludwigsvorstadt-Isarvorstadt,München
+3,Maxvorstadt,München
+4,Schwabing-West,München
+5,Au-Haidhausen,München
+6,Sendling,München
+7,Sendling-Westpark,München
+8,Schwanthalerhöhe,München
+9,Neuhausen-Nymphenburg,München
+10,Moosach,München
+11,Milbertshofen-Am Hart,München
+12,Schwabing-Freimann,München
+13,Bogenhausen,München
+14,Berg am Laim,München
+15,Trudering-Riem,München
+16,Ramersdorf-Perlach,München
+17,Obergiesing-Fasangarten,München
+18,Untergiesing-Harlaching,München
+19,Thalkirchen-Obersendling-Forstenried-Fürstenried-Solln,München
+20,Hadern,München
+21,Pasing-Obermenzing,München
+22,Aubing-Lochhausen-Langwied,München
+23,Allach-Untermenzing,München
+24,Feldmoching-Hasenbergl,München
+25,Laim,München
+1,Altstadt und engere Innenstadt,Nürnberg
+2,Weiterer Innenstadtgürtel Süd,Nürnberg
+3,Weiterer Innenstadtgürtel West/Nord/Ost,Nürnberg
+4,Südöstliche Außenstadt,Nürnberg
+5,Südliche Außenstadt,Nürnberg
+6,Südwestliche Außenstadt ,Nürnberg
+7,Westliche Außenstadt,Nürnberg
+8,Nordwestliche Außenstadt,Nürnberg
+9,Nordöstliche Außenstadt,Nürnberg
+10,Östliche Außenstadt,Nürnberg
+1,Stuttgart-Mitte,Stuttgart
+2,Stuttgart-Nord,Stuttgart
+3,Stuttgart-Ost,Stuttgart
+4,Stuttgart-Süd,Stuttgart
+5,Stuttgart-West,Stuttgart
+6,Bad Cannstatt,Stuttgart
+7,Birkach,Stuttgart
+8,Botnang,Stuttgart
+9,Degerloch,Stuttgart
+10,Feuerbach,Stuttgart
+11,Hedelfingen,Stuttgart
+12,Möhringen,Stuttgart
+13,Mühlhausen,Stuttgart
+14,Münster,Stuttgart
+15,Obertürkheim,Stuttgart
+16,Plieningen,Stuttgart
+17,Sillenbuch,Stuttgart
+18,Stammheim,Stuttgart
+19,Untertürkheim,Stuttgart
+20,Vaihingen,Stuttgart
+21,Wangen,Stuttgart
+22,Weilimdorf,Stuttgart
+23,Zuffenhausen,Stuttgart
+1,Elberfeld,Wuppertal
+2,Elberfeld-West,Wuppertal
+3,Uellendahl-Katernberg,Wuppertal
+4,Vohwinkel,Wuppertal
+5,Cronenberg,Wuppertal
+6,Barmen,Wuppertal
+7,Oberbarmen,Wuppertal
+8,Heckinghausen,Wuppertal
+9,Langerfeld-Beyenburg,Wuppertal
+10,Ronsdorf,Wuppertal
